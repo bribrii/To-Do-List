@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100vh;     /* ocupa 100% da altura da tela */
+  overflow: hidden;  /* remove o scroll */
+}
+
+body {
+  background: 
+    linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.7)),
+    url('./download.jpeg') no-repeat center center;
+  background-size: cover;
+}
+
+.conteudo-site {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    gap: 10px;
+}
+
+.conteudo-titulo {
+    font-family: "Bebas Neue", sans-serif;
+    color: #E67E22;
+    font-size: 70px;
+    font: bold;
+}
+
+.conteudo-input-botao {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.conteudo-input {
+    font-family: "Montserrat", sans-serif;
+    padding: 7px;
+    height: 40px;
+    width: 320px;
+    border: 1px solid #777777;
+    border-radius: 2px;
+    background-color: #1E1E1E;
+    color: #F2F2F2;
+    outline: none;
+}
+
+.conteudo-input::placeholder {
+    color: #777777;
+}
+
+.conteudo-botao {
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    background-color: #E67E22;
+    color: #FFFFFF;
+    border: 1px solid #666666;
+    height: 35px;
+    width: 100px;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+.conteudo-botao:hover {
+    background-color: #D35400;
+    color: #000000;
+    cursor: pointer;
+}
+
+.conteudo-listas {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    font-family: "Montserrat", sans-serif;
+    background-color: #1E1E1E;
+    color: #F2F2F2;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 5px;
+    width: 420px;
+    font-weight: bold;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: center;
+}
+
+span {
+    cursor: pointer;
+}
